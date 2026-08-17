@@ -1,0 +1,304 @@
+body{ text-align: center;
+    padding: 0px;
+    margin: 0px;
+    
+
+    
+}
+.container{
+    display: flex;
+    box-sizing: border-box;
+    margin: 10px;
+    
+}
+.box1,.box2,.box3{
+    list-style-type: none;
+    background-color: rgba(241, 242, 245, 0.856);
+    color: black;
+list-style-type: none;
+    height: 200px;
+    width: 200px;
+        margin: 20px 20px;
+        border-radius: 8px;
+
+
+}
+ul{
+    list-style-type: none;
+                
+
+}
+.container{
+    justify-content: center;
+}
+.nav-links{
+    display: flex;
+    background-color:blue;
+    gap: 50px;
+
+}
+/* Reset list default styles and enable horizontal Flexbox layout */
+ul.header {
+  list-style: none;         /* Removes bullet points */
+  margin: 0;
+  padding: 0;
+      justify-content: end;
+
+  display: flex;            /* Aligns items side-by-side */
+  background-color: none;   /* Background color for navbar */
+  gap: 20px;                /* Adds equal space between menu items */
+}
+
+/* Style the links inside each list item */
+ul.header li a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;    /* Removes default blue underlines */
+  padding: 14px 20px;
+  font-family: sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+/* Add a visual hover effect */
+ul.header li a:hover {
+  background-color: #555;
+  color: #00d4ff;
+}
+
+
+
+/* Container Box */
+.img {
+  background-color: #8b0000; /* Dark red background */
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  max-width: 1500px;
+  margin: 20px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Headings */
+.img h3 {
+  font-size: 1.5rem;
+  margin: 15px 0;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Image Styling & Alignment */
+.img img {
+  width: 180px;
+  height: 125px;
+  object-fit: cover;
+  margin: 8px;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+/* Image Zoom Hover Effect */
+.img img:hover {
+  transform: scale(1.05);
+}
+
+/* Base Button Styling */
+.img button {
+  padding: 10px 24px;
+  margin: 8px 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px; /* Smooth pill shape */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Custom Button Colors */
+.img button.Subscribe {
+  background-color: red; /* red*/
+  color: white;
+}
+
+.img button.Join {
+  background-color: #ffffff; /* blue */
+  color: blue;
+}
+
+.img button.Register {
+  background-color: #00d26a; /* Green */
+  color: #ffffff;
+}
+
+/* Interactive Hover States */
+.img button:hover {
+  transform: translateY(-3px);
+  
+}
+
+.img button:active {
+  transform: translateY(0);
+}
+
+/* Flexbox Container Layout for box1, box2, and box3 */
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Individual Boxes (box1, box2, box3) */
+.container > div {
+  flex: 1; /* Gives all three boxes equal width */
+  background-color: #ffffff;
+  padding: 20px;
+  
+}
+
+/* Box Headings */
+.container h4 {
+  color: #1a365d;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  text-align: center;
+  text-transform: capitalize;
+  border-bottom: 2px solid #edf2f7;
+  padding-bottom: 8px;
+}
+
+/* Flexbox Styling for List Items inside the Boxes */
+.container ul {
+  list-style: none; /* Removes default bullet points */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Equal spacing between list items */
+}
+
+.container ul li {
+  background-color: #f7fafc;
+  padding: 10px 14px;
+  border-radius: 6px;
+  
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Interactive Hover State for List Items */
+.container ul li:hover {
+  background-color: #edf2f7;
+  transform: translateX(4px); /* Subtle slide effect on hover */
+}
+
+/* Mobile Responsive Stacking */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column; /* Stacks boxes vertically on mobile screens */
+  }
+}
+/* Navigation Container */
+nav {
+  position: relative;          /* Container reference for absolute positioning */
+  display: flex;
+  justify-content: flex-end;   /* Pushes list links to the right (or use 'center') */
+  align-items: center;
+  background-color: #1a365d;   /* Deep navy blue */
+  padding: 15px 30px;
+  min-height: 60px;
+}
+
+/* Absolute Positioned Logo on Far Left Corner */
+.nav-logo {
+  position: absolute;
+  left: 20px;                 /* Pinned to the left corner */
+  top: 50%;
+  transform: translateY(-50%);/* Perfect vertical centering */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  z-index: 10;
+}
+
+/* Book Icon */
+.book-icon {
+  font-size: 1.4rem;
+}
+
+/* Header Links List */
+ul.header {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: #f4f4f4;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.footer-col h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #cccccc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #007bff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333333;
+  font-size: 0.85rem;
+  color: #888888;
+}
